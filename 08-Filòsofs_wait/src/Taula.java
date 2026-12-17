@@ -8,7 +8,7 @@ public class Taula {
         forquilles = new Forquilla[numeroFilosofs];
 
         for (int i = 0; i < numeroFilosofs; i++) {
-            comensals[i] = new Filosof("fil" + i);
+            comensals[i] = new Filosof(i);
             forquilles[i] = new Forquilla(i);
         }
 
